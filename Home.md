@@ -20,6 +20,7 @@
 9. **[Formulas & Data Validation](Formulas-and-Data-Validation)** — Standard formulas, shared formulas (`fillFormula`), and dropdown/number data validation.
 10. **[Tables, Conditional Formatting, & Media](Tables-Conditional-Formatting-and-Media)** — Excel Tables (`addTable`), Conditional Formatting, Images, Comments, and Page Breaks.
 11. **[CSV & Browser Usage](CSV-and-Browser-Usage)** — Reading/writing CSV files and using `dist/exceljs.min.js` in the browser.
+12. **[Page Setup, Auto Filters, Outlines, & Defined Names](Page-Setup-AutoFilter-and-Advanced)** — Print setup, margins, headers/footers, autoFilter, outline grouping, defined names, and `ValueType`.
 
 ---
 
